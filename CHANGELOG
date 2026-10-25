@@ -1,3 +1,8 @@
+* Thu Dec 03 2026 Steven Pritchard <steve@sicura.us> - 4.1.1
+- Call `DeepMerge.deep_merge!` explicitly instead of `Hash#deep_merge!`, so
+  compliance data merges correctly when another library (such as
+  activesupport) replaces `Hash#deep_merge!`
+
 * Sun Oct 25 2026 Steven Pritchard <steve@sicura.us> - 4.1.0
 - Add support for OpenVox 9
 - Update metadata.json dependency ranges from the Forge
